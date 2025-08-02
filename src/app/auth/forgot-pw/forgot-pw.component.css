@@ -1,0 +1,49 @@
+.login-form{
+    display: flex;
+    flex-direction: column;
+    padding: 4rem;
+    justify-content:space-around;
+    /* height: 30vh; */
+    background-color: rgb(223, 240, 255);
+    width:fit-content;
+    margin: auto;
+    border-radius: 1rem;
+    
+}
+.label-input{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+input,[type="radio"]{
+    border: 1px solid rgb(26, 129, 231);
+    border-radius: 4px;
+    height: 1.2rem;
+    padding: 0.2rem;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 90vh;
+    font-size: 0.9em;
+}
+label{
+    margin-right: 5px;
+    text-wrap: wrap;
+}
+button{
+    height: 2rem;
+    background-color:rgb(26, 129, 231); 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    
+}
+input{
+    border: 1px solid rgb(26, 129, 231);
+    border-radius: 4px;
+    height: 1.8rem;
+    padding: 0.2rem;
+    margin-top: 10px;
+}
