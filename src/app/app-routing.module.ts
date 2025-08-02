@@ -22,6 +22,11 @@ const routes: Routes = [
   {path:'dashboard',component:DashboardComponent},
   {path:'medicine-reminder',component:MedicineReminderComponent},
   {path:'add-medicine',component:AddMedicineComponent}
+
+
+
+  ,{path:'medication-reminders',component:MedicineReminderComponent},
+  
 ];
 
 @NgModule({
