@@ -1,13 +1,16 @@
-<form [formGroup]="forgotPWForm" (ngSubmit)="submitForm()">
-    
-    <div class="login-form">
-        <div class="label-input">
-            <label for="email">Email</label>
-            <input type="text" placeholder="Enter email" formControlName="email" />
-        </div>
-        <p *ngIf="isEmailValid('email')">email should be valid</p>
-        <p *ngIf="isEmailRequired('email')">email required</p>
-        <button>Send Mail</button>
-    </div>
+<h2>Forgot Password</h2>
+<form [formGroup]="forgotPWForm" class="login-form" (ngSubmit)="submitForm()">
+  <div class="label-input">
+    <label>Email</label>
+    <input type="text" placeholder="Enter email" formControlName="email" />
+  </div>
+  <p *ngIf="isEmailValid('email')">Email should be valid</p>
+  <p *ngIf="isEmailRequired('email')">Email required</p>
+
+  <div class="label-input">
+    <label>New Password</label>
+    <input type="password" placeholder="Enter new password" formControlName="newPassword" />
+  </div>
+
+  <button type="submit">Reset Password</button>
 </form>
-<!-- {{loginForm.value | json}} -->
