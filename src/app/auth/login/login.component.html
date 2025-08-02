@@ -1,4 +1,4 @@
-<form [formGroup]="loginForm" (ngSubmit)="submitForm()">
+<!-- <form [formGroup]="loginForm" (ngSubmit)="submitForm()">
     
     <div class="login-form">
         
@@ -7,15 +7,15 @@
             <input type="text" placeholder="Enter username" formControlName="username" />
         </div>
         <p *ngIf="isFormControlError('username')">username required</p>
-        <!-- <p *ngIf="checkIfUserExists('username')">username already exists</p> -->
-        <div class="label-input">
+         <p *ngIf="checkIfUserExists('username')">username already exists</p> -->
+        <!-- <div class="label-input">
             <label for="email">Email</label>
             <input type="text" placeholder="Enter email" formControlName="email" />
         </div>
         <p *ngIf="isEmailValid('email')">email should be valid</p>
-        <p *ngIf="isEmailRequired('email')">email required</p>
+        <p *ngIf="isEmailRequired('email')">email required</p> -->
          <!-- <p *ngIf="checkIfUserExists('email')">username already exists</p> -->
-        <div class="label-input">
+        <!-- <div class="label-input">
             <label for="password">Password</label>
             <input type="password" placeholder="Password" formControlName="password" />
         </div>
@@ -24,4 +24,27 @@
         <p *ngIf="inValidCredentials" class="errors">Username or password is incorrect</p>
     </div>
 </form>
-<!-- {{loginForm.value | json}} -->
+{{loginForm.value | json}} --> 
+<form [formGroup]="loginForm" (ngSubmit)="submitForm()">
+  <div class="login-form">
+    <!-- Email -->
+    <div class="label-input">
+      <label for="email">Email</label>
+      <input type="text" placeholder="Enter email" formControlName="email" />
+    </div>
+    <p *ngIf="isEmailValid('email')">Email should be valid</p>
+    <p *ngIf="isEmailRequired('email')">Email required</p>
+
+    <!-- Password -->
+    <div class="label-input">
+      <label for="password">Password</label>
+      <input type="password" placeholder="Password" formControlName="password" />
+    </div>
+
+    <a (click)="navigateToForgotPW()" class="text-primary">Forgot password?</a>
+
+    <button type="submit">Login</button>
+
+    <p *ngIf="inValidCredentials" class="errors">Invalid email or password</p>
+  </div>
+</form>
