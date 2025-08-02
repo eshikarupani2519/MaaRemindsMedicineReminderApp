@@ -35,33 +35,26 @@
 <p *ngIf="isFormControlError('timing')" class="errors">timing required</p>
 
 <div class="label-input">
-    <label for="fullName">Before/After meal</label>
-    <select name="frequency" formControlName="frequency">
-        <option value="Daily">Daily</option>
-        <option value="Alternatively">Alternatively</option>
+    <label for="beforeOrAfterMeal">Before/After meal</label>
+    <select name="beforeOrAfterMeal" formControlName="beforeOrAfterMeal">
+        <option value="Before">Before</option>
+        <option value="After">After</option>
     </select>
 </div>
-<p *ngIf="isFormControlError('frequency')" class="errors">frequency required</p>
+<p *ngIf="isFormControlError('beforeOrAfterMeal')" class="errors">before Or After Meal Information required</p>
 
 <div class="label-input">
-    <label for="fullName">Age</label>
-    <input type="text" name="age" required formControlName="age">
+    <label for="quantityYouHave">quantityYouHave</label>
+    <input type="text" name="quantityYouHave" required formControlName="quantityYouHave">
 </div>
-<p *ngIf="isFormControlError('age')" class="errors">age required</p>
+<p *ngIf="isFormControlError('quantityYouHave')" class="errors">quantityYouHave required</p>
 
 <div class="label-input">
-    <label for="fullName">Family member name</label>
-    <input type="text" name="familyMemberName" required formControlName="familyMemberName">
+    <label for="description">description</label>
+    <input type="description" name="description" required formControlName="description">
 </div>
-<p *ngIf="isFormControlError('familyMemberName')" class="errors">famil yMember Name required</p>
 
-<div class="label-input">
-    <label for="fullName">Family member phone</label>
-    <input type="text" name="familyMemberPh" required formControlName="familyMemberPh">
-</div>
-<p *ngIf="isFormControlError('familyMemberPh')" class="errors">Family member phone required</p>
-
-<button [disabled]="this.regFormGroup.invalid || usernameError" >Register</button>
+<button [disabled]="this.addPill.invalid" >Add</button>
 </form>
 </div>
-{{regFormGroup.value | json}}
+<!-- {{regFormGroup.value | json}} -->
