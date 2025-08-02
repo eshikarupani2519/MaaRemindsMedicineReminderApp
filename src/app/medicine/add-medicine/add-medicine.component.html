@@ -44,6 +44,12 @@
 <p *ngIf="isFormControlError('beforeOrAfterMeal')" class="errors">before Or After Meal Information required</p>
 
 <div class="label-input">
+    <label for="quantityYouHave">quantityYouHave</label>
+    <input type="text" name="quantityYouHave" required formControlName="quantityYouHave">
+</div>
+<p *ngIf="isFormControlError('quantityYouHave')" class="errors">quantityYouHave required</p>
+
+<div class="label-input">
     <label for="description">description</label>
     <input type="description" name="description" required formControlName="description">
 </div>
