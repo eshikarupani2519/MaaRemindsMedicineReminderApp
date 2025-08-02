@@ -27,10 +27,14 @@ import { AppComponent } from './app.component';
 import { AuthModule } from './auth/auth.module';
 import { PublicModule } from './public/public.module';
 import { MedicineModule } from './medicine/medicine.module';
+import { AddAppointmentComponent } from './appointment/add-appointment/add-appointment.component';
+import { AppointmentReminderComponent } from './appointment/appointment-reminder/appointment-reminder.component';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    AddAppointmentComponent,
+    AppointmentReminderComponent
   ],
   imports: [
     BrowserModule,

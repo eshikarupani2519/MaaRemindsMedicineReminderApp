@@ -8,6 +8,8 @@ import { HomeComponent } from './public/home/home.component';
 import { DashboardComponent } from './public/dashboard/dashboard.component';
 import { MedicineReminderComponent } from './medicine/medicine-reminder/medicine-reminder.component';
 import { AddMedicineComponent } from './medicine/add-medicine/add-medicine.component';
+import { AddAppointmentComponent } from './appointment/add-appointment/add-appointment.component';
+import { AppointmentReminderComponent } from './appointment/appointment-reminder/appointment-reminder.component';
 
 
 const routes: Routes = [
@@ -21,6 +23,9 @@ const routes: Routes = [
   {path:'dashboard',component:DashboardComponent},
   {path:'medicine-reminder',component:MedicineReminderComponent},
   {path:'add-medicine',component:AddMedicineComponent},
+  {path:'add-appointment',component:AddAppointmentComponent},
+  {path:'appointment-reminder',component:AppointmentReminderComponent}
+  
 
 ];
 

@@ -1,0 +1,40 @@
+<div>
+    <h2 class="text-primary text-center my-2">Add an Appointment</h2>
+<form class="reg-form" [formGroup]="addAppointment" (ngSubmit)="submitData()">
+<div class="label-input">
+    <label for="email">Doctor name</label>
+    <input type="text" name="name" required formControlName="name">
+</div>
+<p *ngIf="isFormControlError('name')" class="errors">name required</p>
+
+<div class="label-input">
+    <label for="email">Clinic name</label>
+    <input type="text" name="name" required formControlName="clinicName">
+</div>
+<p *ngIf="isFormControlError('name')" class="errors">name required</p>
+
+<div class="label-input">
+    <label for="Date">Date</label>
+    <input type="date" name="startDate" required formControlName="Date">
+</div>
+<p *ngIf="isFormControlError('phone')" class="errors">date required</p>
+
+
+
+<div class="label-input">
+    <label for="timing">Timing</label>
+    <input type="time" name="timing" required formControlName="timing">
+</div>
+<p *ngIf="isFormControlError('timing')" class="errors">timing required</p>
+
+
+
+<div class="label-input">
+    <label for="purpose">Purpose</label>
+    <input type="purpose" name="purpose" required formControlName="purpose">
+</div>
+
+<button [disabled]="this.addAppointment.invalid" >Add</button>
+</form>
+</div>
+<!-- {{regFormGroup.value | json}} -->
