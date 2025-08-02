@@ -1,0 +1,83 @@
+import { Component } from '@angular/core';
+import { FormControl, FormGroup, Validators } from '@angular/forms';
+import { Router } from '@angular/router';
+
+@Component({
+  selector: 'app-login',
+  templateUrl: './login.component.html',
+  styleUrls: ['./login.component.css']
+})
+export class LoginComponent {
+  currentUsername:string=''
+  inValidCredentials:any=false;
+  constructor(private router:Router) { }
+
+
+ loginForm = new FormGroup({
+    username: new FormControl('', [Validators.required]),
+    password: new FormControl(''),
+    email: new FormControl('', [Validators.email, Validators.required])
+  })
+  // ngOnInit() {
+  //   this.subscribeToUsername();
+  // }
+  getFormControl(name:string){
+    return this.loginForm.get(name)
+  }
+  isFormControlError(name: string) {
+    return this.loginForm.get(name)?.invalid && this.loginForm.get(name)?.dirty
+  }
+  isEmailValid(email: string) {
+    return this.loginForm.get(email)?.invalid && this.loginForm.get(email)?.touched
+  }
+  isEmailRequired(name: string) {
+    return this.loginForm.get(name)?.touched && this.loginForm.get(name)?.errors?.['required']
+  }
+ submitForm(){
+    console.log(this.loginForm.value)
+
+    this.validateLogin(this.loginForm.get('username')?.value,
+    this.loginForm.get('password')?.value)
+  }
+
+  validateLogin(username:any,password:any){
+    // let users=this.DatabaseService.selectUsers();
+    // for(let user of users){
+    //   if(user.username===username && user.password===password){
+       
+        
+    //     this.DatabaseService.updateLoggedIn(true);
+    //     this.DatabaseService.updateLoggedInUser(username);
+    //     this.router.navigate(['home'])
+       
+    //   }else{
+    //     this.inValidCredentials=true;
+       
+    //   }
+    // }
+  }
+}
+// this.router.navigate(['home'])
+//navigate mai array dena padtay agar bina array krnay toh navigateByUrl
+
+
+  // subscribeToUsername() {
+  //   this.loginForm.get('username')?.valueChanges.subscribe((value:any) => {
+  //     console.log(value)
+  //   })
+  // }
+  // checkData(){
+  //   this.AuthService.checkData().subscribe((response:any)=>{
+  //     response.forEach((resp:any) => {
+  //       if(resp.email===this.loginForm.value.email && resp.username===this.loginForm.value.username && resp.password===this.loginForm.value.password)
+  //     {
+  //       console.log('valid')
+  //       alert('login success!');
+  //       this.router.navigate(['home']);
+  //     }
+  //     });
+      
+  //   })
+  // }
+  
+

@@ -1,0 +1,56 @@
+<div>
+    <h2 class="text-primary text-center my-2">Register</h2>
+<form class="reg-form" [formGroup]="regFormGroup" (ngSubmit)="submitData()">
+<div class="label-input">
+    <label for="email">Email</label>
+    <input type="email" name="email" required email formControlName="email">
+</div>
+<p *ngIf="this.getFormControl('email')?.dirty && this.getFormControl('email')?.touched && this.getFormControl('email')?.errors?.['email']" class="errors">invalid email</p>
+<p *ngIf="isFormControlError('email')" class="errors">email required</p>
+
+<div class="label-input">
+    <label for="fullName">Phone no.</label>
+    <input type="text" name="phone" required formControlName="phone">
+</div>
+<p *ngIf="isFormControlError('phone')" class="errors">Phone no. required</p>
+
+<div class="label-input">
+    <label for="fullName">Full name</label>
+    <input type="text" name="fullName" required formControlName="fullName">
+</div>
+<p *ngIf="isFormControlError('fullName')" class="errors">fullName required</p>
+<div class="label-input">
+    <label for="password">Password</label>
+    <input type="password" name="password" required formControlName="password">
+</div>
+<p *ngIf="isFormControlError('password')" class="errors">password required</p>
+<div class="label-input">
+    <label for="confirmPassword">Confirm password</label>
+    <input type="password" name="confirmPassword" required formControlName="confirmPassword">
+</div>
+
+<p *ngIf="isFormControlError('confirmPassword')" class="errors">confirmation required</p>
+<p *ngIf="checkPassword()" class="errors">passwords dont match</p>
+
+<div class="label-input">
+    <label for="fullName">Age</label>
+    <input type="text" name="age" required formControlName="age">
+</div>
+<p *ngIf="isFormControlError('age')" class="errors">age required</p>
+
+<div class="label-input">
+    <label for="fullName">Family member name</label>
+    <input type="text" name="familyMemberName" required formControlName="familyMemberName">
+</div>
+<p *ngIf="isFormControlError('familyMemberName')" class="errors">famil yMember Name required</p>
+
+<div class="label-input">
+    <label for="fullName">Family member phone</label>
+    <input type="text" name="familyMemberPh" required formControlName="familyMemberPh">
+</div>
+<p *ngIf="isFormControlError('familyMemberPh')" class="errors">Family member phone required</p>
+
+<button [disabled]="this.regFormGroup.invalid || usernameError" >Register</button>
+</form>
+</div>
+<!-- {{regFormGroup.value | json}} -->

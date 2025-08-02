@@ -1,0 +1,26 @@
+<form [formGroup]="loginForm" (ngSubmit)="submitForm()">
+    
+    <div class="login-form">
+        
+        <div class="label-input">
+            <label for="username">Username</label>
+            <input type="text" placeholder="Enter username" formControlName="username" />
+        </div>
+        <p *ngIf="isFormControlError('username')">username required</p>
+        <!-- <p *ngIf="checkIfUserExists('username')">username already exists</p> -->
+        <div class="label-input">
+            <label for="email">Email</label>
+            <input type="text" placeholder="Enter email" formControlName="email" />
+        </div>
+        <p *ngIf="isEmailValid('email')">email should be valid</p>
+        <p *ngIf="isEmailRequired('email')">email required</p>
+         <!-- <p *ngIf="checkIfUserExists('email')">username already exists</p> -->
+        <div class="label-input">
+            <label for="password">Password</label>
+            <input type="password" placeholder="Password" formControlName="password" />
+        </div>
+        <button>Login</button>
+        <p *ngIf="inValidCredentials" class="errors">Username or password is incorrect</p>
+    </div>
+</form>
+<!-- {{loginForm.value | json}} -->
