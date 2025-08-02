@@ -1,10 +1,13 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { AddMedicineComponent } from './add-medicine/add-medicine.component';
 
 
 
 @NgModule({
-  declarations: [],
+  declarations: [
+    AddMedicineComponent
+  ],
   imports: [
     CommonModule
   ]
