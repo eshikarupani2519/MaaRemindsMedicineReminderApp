@@ -1,1 +1,13 @@
-<p>forgot-pw works!</p>
+<form [formGroup]="forgotPWForm" (ngSubmit)="submitForm()">
+    
+    <div class="login-form">
+        <div class="label-input">
+            <label for="email">Email</label>
+            <input type="text" placeholder="Enter email" formControlName="email" />
+        </div>
+        <p *ngIf="isEmailValid('email')">email should be valid</p>
+        <p *ngIf="isEmailRequired('email')">email required</p>
+        <button>Send Mail</button>
+    </div>
+</form>
+<!-- {{loginForm.value | json}} -->

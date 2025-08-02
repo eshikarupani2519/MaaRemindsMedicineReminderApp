@@ -39,7 +39,9 @@ export class LoginComponent {
     this.validateLogin(this.loginForm.get('username')?.value,
     this.loginForm.get('password')?.value)
   }
-
+navigateToForgotPW(){
+  this.router.navigate(['forgotPW'])
+}
   validateLogin(username:any,password:any){
     // let users=this.DatabaseService.selectUsers();
     // for(let user of users){

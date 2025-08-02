@@ -19,6 +19,7 @@
             <label for="password">Password</label>
             <input type="password" placeholder="Password" formControlName="password" />
         </div>
+        <a (click)="navigateToForgotPW()" class="text-primary">Forgot password?</a>
         <button>Login</button>
         <p *ngIf="inValidCredentials" class="errors">Username or password is incorrect</p>
     </div>
