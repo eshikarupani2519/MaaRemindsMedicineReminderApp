@@ -25,6 +25,8 @@ import { ReactiveFormsModule, FormsModule } from '@angular/forms'; // ✅ Added 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { AuthModule } from './auth/auth.module';
+import { PublicModule } from './public/public.module';
+import { MedicineModule } from './medicine/medicine.module';
 
 @NgModule({
   declarations: [
@@ -36,7 +38,10 @@ import { AuthModule } from './auth/auth.module';
     AuthModule,
     HttpClientModule,       // ✅ Required for API calls
     ReactiveFormsModule,    // ✅ Required for FormGroup, FormControl
-    FormsModule             // ✅ If using ngModel anywhere
+    FormsModule    ,
+    MedicineModule   ,
+    PublicModule,
+    ReactiveFormsModule      // ✅ If using ngModel anywhere
   ],
   providers: [],
   bootstrap: [AppComponent]

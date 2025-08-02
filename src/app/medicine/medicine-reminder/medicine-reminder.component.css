@@ -1,0 +1,55 @@
+.dashboard-container {
+  padding: 20px 40px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+}
+
+.header h1 {
+  color: rgb(3, 45, 91);
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  background-color: rgb(223, 240, 255);
+  color: rgb(3, 45, 91);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  width: 75%;
+  height: 100px;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  background-color: #d9ecff;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.card-left h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.card-left p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: #003366;
+}
+
+.arrow {
+  font-size: 24px;
+  color: rgb(3, 45, 91);
+}

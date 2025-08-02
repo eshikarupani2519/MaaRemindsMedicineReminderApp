@@ -7,6 +7,8 @@ import { ProfileComponent } from './auth/profile/profile.component';
 import { ForgotPWComponent } from './auth/forgot-pw/forgot-pw.component';
 import { HomeComponent } from './public/home/home.component';
 import { DashboardComponent } from './public/dashboard/dashboard.component';
+import { MedicineReminderComponent } from './medicine/medicine-reminder/medicine-reminder.component';
+import { AddMedicineComponent } from './medicine/add-medicine/add-medicine.component';
 
 
 const routes: Routes = [
@@ -16,12 +18,9 @@ const routes: Routes = [
   {path:'register',component:RegisterComponent},
   {path:'profile',component:ProfileComponent},
   {path:'forgotPW',component:ForgotPWComponent},
-  {path:'dashboard',component:DashboardComponent}
-
-
-
-
-
+  {path:'dashboard',component:DashboardComponent},
+  {path:'medicine-reminder',component:MedicineReminderComponent},
+  {path:'add-medicine',component:AddMedicineComponent}
 ];
 
 @NgModule({
