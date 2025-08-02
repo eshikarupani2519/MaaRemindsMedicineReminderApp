@@ -7,19 +7,34 @@ import { ProfileComponent } from './auth/profile/profile.component';
 import { ForgotPWComponent } from './auth/forgot-pw/forgot-pw.component';
 import { HomeComponent } from './public/home/home.component';
 import { DashboardComponent } from './public/dashboard/dashboard.component';
+import { MedicineReminderComponent } from './medicine/medicine-reminder/medicine-reminder.component';
+import { AddMedicineComponent } from './medicine/add-medicine/add-medicine.component';
 
 
 const routes: Routes = [
-  { path: '', component: HomeComponent },
-  { path: 'login', component: LoginComponent },
-  { path: 'register', component: RegisterComponent },
 
-  { path: 'profile', component: ProfileComponent }
-  , { path: 'forgotPW', component: ForgotPWComponent },
-  { path: 'dashboard', component: DashboardComponent }
+  {path:'',component:HomeComponent},
+  {path:'login',component:LoginComponent},
+  {path:'register',component:RegisterComponent},
+<<<<<<< HEAD
+  {path:'profile',component:ProfileComponent},
+  {path:'forgotPW',component:ForgotPWComponent},
+  {path:'dashboard',component:DashboardComponent},
+  {path:'medicine-reminder',component:MedicineReminderComponent},
+  {path:'add-medicine',component:AddMedicineComponent}
+=======
+
+
+  {path:'profile',component:ProfileComponent}
+,{path:'forgotPW',component:ForgotPWComponent},
+{path:'dashboard',component:DashboardComponent}
+
+ 
 
 
 
+
+>>>>>>> f35226c1df152b0a9ad59f79203c3c069146264f
 ];
 
 @NgModule({
