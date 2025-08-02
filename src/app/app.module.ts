@@ -41,7 +41,7 @@ import { MedicineModule } from './medicine/medicine.module';
     FormsModule    ,
     MedicineModule   ,
     PublicModule,
-    ReactiveFormsModule      // ✅ If using ngModel anywhere
+    FormsModule      // ✅ If using ngModel anywhere
   ],
   providers: [],
   bootstrap: [AppComponent]

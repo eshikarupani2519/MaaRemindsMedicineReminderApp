@@ -3,7 +3,6 @@ import { RouterModule, Routes } from '@angular/router';
 import { LoginComponent } from './auth/login/login.component';
 import { RegisterComponent } from './auth/register/register.component';
 import { ProfileComponent } from './auth/profile/profile.component';
-
 import { ForgotPWComponent } from './auth/forgot-pw/forgot-pw.component';
 import { HomeComponent } from './public/home/home.component';
 import { DashboardComponent } from './public/dashboard/dashboard.component';
@@ -17,16 +16,21 @@ const routes: Routes = [
   {path:'login',component:LoginComponent},
   {path:'register',component:RegisterComponent},
 
-  {path:'profile',component:ProfileComponent},
+{path:'profile',component:ProfileComponent},
   {path:'forgotPW',component:ForgotPWComponent},
   {path:'dashboard',component:DashboardComponent},
   {path:'medicine-reminder',component:MedicineReminderComponent},
+<<<<<<< HEAD
   {path:'add-medicine',component:AddMedicineComponent}
 
 
 
   ,{path:'medication-reminders',component:MedicineReminderComponent},
   
+=======
+  {path:'add-medicine',component:AddMedicineComponent},
+
+>>>>>>> 3c5b8a41e45e7fbb86c63251e51ae1ca4bb8545e
 ];
 
 @NgModule({
