@@ -5,6 +5,7 @@ import { AddMedicineComponent } from './add-medicine/add-medicine.component';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 
 import { MedicineReminderComponent } from './medicine-reminder/medicine-reminder.component';
+import { MedicineInfoComponent } from './medicine-info/medicine-info.component';
 
 
 
@@ -13,7 +14,8 @@ import { MedicineReminderComponent } from './medicine-reminder/medicine-reminder
 @NgModule({
   declarations: [
     AddMedicineComponent,
-    MedicineReminderComponent
+    MedicineReminderComponent,
+    MedicineInfoComponent
   ],
   imports: [
     CommonModule,

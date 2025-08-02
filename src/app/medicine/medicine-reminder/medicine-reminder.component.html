@@ -23,7 +23,7 @@
           <h3>{{ med.name }}</h3>
           <p>{{ med.time }}</p>
         </div>
-        <div class="arrow">➔</div>
+        <div class="arrow" (click)="goToMedicineInfo(med.id)">➔</div>
       </div>
     </div>
   </div>

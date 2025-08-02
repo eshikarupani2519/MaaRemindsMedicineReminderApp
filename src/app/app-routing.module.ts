@@ -8,6 +8,7 @@ import { HomeComponent } from './public/home/home.component';
 import { DashboardComponent } from './public/dashboard/dashboard.component';
 import { MedicineReminderComponent } from './medicine/medicine-reminder/medicine-reminder.component';
 import { AddMedicineComponent } from './medicine/add-medicine/add-medicine.component';
+import { MedicineInfoComponent } from './medicine/medicine-info/medicine-info.component';
 
 
 const routes: Routes = [
@@ -20,17 +21,15 @@ const routes: Routes = [
   {path:'forgotPW',component:ForgotPWComponent},
   {path:'dashboard',component:DashboardComponent},
   {path:'medicine-reminder',component:MedicineReminderComponent},
-<<<<<<< HEAD
+
   {path:'add-medicine',component:AddMedicineComponent}
 
 
 
-  ,{path:'medication-reminders',component:MedicineReminderComponent},
-  
-=======
-  {path:'add-medicine',component:AddMedicineComponent},
 
->>>>>>> 3c5b8a41e45e7fbb86c63251e51ae1ca4bb8545e
+
+
+  ,{path:'medicine-info/:id',component:MedicineInfoComponent}
 ];
 
 @NgModule({

@@ -1,0 +1,18 @@
+.medicine-info{
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background-color: rgb(223, 240, 255);
+    border-radius: 1rem;
+    margin: 1rem;
+    color: rgb(3, 45, 91);
+}
+button{
+    height: 2rem;
+    /* background-color: rgb(26, 129, 231);  */
+    /* color: white; */
+    border: none;
+    border-radius: 5px;
+    width: 40%;
+    margin: 1rem;
+}
