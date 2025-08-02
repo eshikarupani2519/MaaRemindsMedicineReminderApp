@@ -10,6 +10,10 @@ import { MedicineReminderComponent } from './medicine/medicine-reminder/medicine
 import { AddMedicineComponent } from './medicine/add-medicine/add-medicine.component';
 import { AddAppointmentComponent } from './appointment/add-appointment/add-appointment.component';
 import { AppointmentReminderComponent } from './appointment/appointment-reminder/appointment-reminder.component';
+import { AppointmentHistoryComponent } from './appointment/appointment-history/appointment-history.component';
+import { MedicineHistoryComponent } from './medicine/medicine-history/medicine-history.component';
+import { MedicineStockComponent } from './medicine/medicine-stock/medicine-stock.component';
+import { MissedDosageComponent } from './medicine/missed-dosage/missed-dosage.component';
 
 
 const routes: Routes = [
@@ -22,20 +26,14 @@ const routes: Routes = [
   {path:'forgotPW',component:ForgotPWComponent},
   {path:'dashboard',component:DashboardComponent},
   {path:'medicine-reminder',component:MedicineReminderComponent},
-<<<<<<< HEAD
-  {path:'add-medicine',component:AddMedicineComponent}
-
-
-
-  ,{path:'medication-reminders',component:MedicineReminderComponent},
-  
-=======
   {path:'add-medicine',component:AddMedicineComponent},
   {path:'add-appointment',component:AddAppointmentComponent},
-  {path:'appointment-reminder',component:AppointmentReminderComponent}
-  
+  {path:'appointment-reminder',component:AppointmentReminderComponent},
+  {path:'appointment-history',component:AppointmentHistoryComponent},
+  {path:'medicine-history',component:MedicineHistoryComponent},
+  {path:'medicine-stock',component:MedicineStockComponent},
+  {path:'missed-dosage',component:MissedDosageComponent}
 
->>>>>>> 3c5b8a41e45e7fbb86c63251e51ae1ca4bb8545e
 ];
 
 @NgModule({

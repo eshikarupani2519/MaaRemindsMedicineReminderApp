@@ -29,12 +29,14 @@ import { PublicModule } from './public/public.module';
 import { MedicineModule } from './medicine/medicine.module';
 import { AddAppointmentComponent } from './appointment/add-appointment/add-appointment.component';
 import { AppointmentReminderComponent } from './appointment/appointment-reminder/appointment-reminder.component';
+import { AppointmentHistoryComponent } from './appointment/appointment-history/appointment-history.component';
 
 @NgModule({
   declarations: [
     AppComponent,
     AddAppointmentComponent,
-    AppointmentReminderComponent
+    AppointmentReminderComponent,
+    AppointmentHistoryComponent
   ],
   imports: [
     BrowserModule,
@@ -43,7 +45,7 @@ import { AppointmentReminderComponent } from './appointment/appointment-reminder
     HttpClientModule,       // ✅ Required for API calls
     ReactiveFormsModule,    // ✅ Required for FormGroup, FormControl
     FormsModule    ,
-    MedicineModule   ,
+    MedicineModule ,
     PublicModule,
     FormsModule      // ✅ If using ngModel anywhere
   ],
