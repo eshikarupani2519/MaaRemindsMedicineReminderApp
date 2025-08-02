@@ -1,0 +1,67 @@
+<div>
+    <h2 class="text-primary text-center my-2">Add a Pill</h2>
+<form class="reg-form" [formGroup]="addPill" (ngSubmit)="submitData()">
+<div class="label-input">
+    <label for="email">Pill name</label>
+    <input type="text" name="name" required formControlName="name">
+</div>
+<p *ngIf="isFormControlError('name')" class="errors">name required</p>
+
+<div class="label-input">
+    <label for="startDate">Start date</label>
+    <input type="date" name="startDate" required formControlName="startDate">
+</div>
+<p *ngIf="isFormControlError('phone')" class="errors">Start date required</p>
+
+<div class="label-input">
+    <label for="endDate">End date</label>
+    <input type="date" name="endDate" required formControlName="endDate">
+</div>
+<p *ngIf="isFormControlError('phone')" class="errors">End date required</p>
+
+<div class="label-input">
+    <label for="frequency">Frequency</label>
+    <select name="frequency" formControlName="frequency">
+        <option value="Daily">Daily</option>
+        <option value="Alternatively">Alternatively</option>
+    </select>
+</div>
+<p *ngIf="isFormControlError('frequency')" class="errors">frequency required</p>
+
+<div class="label-input">
+    <label for="timing">Timing</label>
+    <input type="time" name="timing" required formControlName="timing">
+</div>
+<p *ngIf="isFormControlError('timing')" class="errors">timing required</p>
+
+<div class="label-input">
+    <label for="fullName">Before/After meal</label>
+    <select name="frequency" formControlName="frequency">
+        <option value="Daily">Daily</option>
+        <option value="Alternatively">Alternatively</option>
+    </select>
+</div>
+<p *ngIf="isFormControlError('frequency')" class="errors">frequency required</p>
+
+<div class="label-input">
+    <label for="fullName">Age</label>
+    <input type="text" name="age" required formControlName="age">
+</div>
+<p *ngIf="isFormControlError('age')" class="errors">age required</p>
+
+<div class="label-input">
+    <label for="fullName">Family member name</label>
+    <input type="text" name="familyMemberName" required formControlName="familyMemberName">
+</div>
+<p *ngIf="isFormControlError('familyMemberName')" class="errors">famil yMember Name required</p>
+
+<div class="label-input">
+    <label for="fullName">Family member phone</label>
+    <input type="text" name="familyMemberPh" required formControlName="familyMemberPh">
+</div>
+<p *ngIf="isFormControlError('familyMemberPh')" class="errors">Family member phone required</p>
+
+<button [disabled]="this.regFormGroup.invalid || usernameError" >Register</button>
+</form>
+</div>
+<!-- {{regFormGroup.value | json}} -->

@@ -14,9 +14,9 @@ export class RegisterComponent {
   constructor(private registerService: RegisterService){
 
   }
-   ngOnInit(){
-    this.subscribeToUserNameChanges();
-  }
+  //  ngOnInit(){
+  //   this.subscribeToUserNameChanges();
+  // }
 regFormGroup=new FormGroup({
   email:new FormControl('',[Validators.required,Validators.email]),
   phone:new FormControl('',[Validators.required]),
