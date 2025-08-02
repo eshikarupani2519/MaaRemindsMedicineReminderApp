@@ -20,6 +20,8 @@ export class MedicineReminderComponent {
   addPill(){
     this.router.navigate(['add-medicine'])
   }
-  
+  goToDashboard() {
+    this.router.navigate(['/dashboard']);
+  }
 
 }

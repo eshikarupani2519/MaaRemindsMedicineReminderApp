@@ -16,5 +16,7 @@ export class MedicineHistoryComponent {
       { name: 'Ibuprofen - 200 mg', time: '8:00 PM',startDate:'19/10/25',endDate:'19/10/25' }
     ];
   
-  
+  goToDashboard() {
+    this.router.navigate(['/dashboard']);
+  }
 }

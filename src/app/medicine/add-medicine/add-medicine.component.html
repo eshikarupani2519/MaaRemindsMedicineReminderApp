@@ -1,6 +1,7 @@
 <div>
-    <h2 class="text-primary text-center my-2">Add a Pill</h2>
+    
 <form class="reg-form" [formGroup]="addPill" (ngSubmit)="submitData()">
+    <h2 class="text-primary text-center my-2">Add a Pill</h2>
 <div class="label-input">
     <label for="email">Pill name</label>
     <input type="text" name="name" required formControlName="name">

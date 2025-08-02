@@ -27,24 +27,27 @@
 {{loginForm.value | json}} --> 
 <form [formGroup]="loginForm" (ngSubmit)="submitForm()">
   <div class="login-form">
+    <h2>Login</h2>
+
     <!-- Email -->
-    <div class="label-input">
+    <div class="form-group">
       <label for="email">Email</label>
-      <input type="text" placeholder="Enter email" formControlName="email" />
+      <input type="text" placeholder="Enter your email" formControlName="email" />
+      <p class="error" *ngIf="isEmailValid('email')">Email should be valid</p>
+      <p class="error" *ngIf="isEmailRequired('email')">Email is required</p>
     </div>
-    <p *ngIf="isEmailValid('email')">Email should be valid</p>
-    <p *ngIf="isEmailRequired('email')">Email required</p>
 
     <!-- Password -->
-    <div class="label-input">
+    <div class="form-group">
       <label for="password">Password</label>
-      <input type="password" placeholder="Password" formControlName="password" />
+      <input type="password" placeholder="Enter your password" formControlName="password" />
     </div>
 
-    <a (click)="navigateToForgotPW()" class="text-primary">Forgot password?</a>
+    <a (click)="navigateToForgotPW()" class="forgot-link">Forgot password?</a>
 
-    <button type="submit">Login</button>
+    <button type="submit" class="login-btn">Login</button>
 
-    <p *ngIf="inValidCredentials" class="errors">Invalid email or password</p>
+    <p *ngIf="inValidCredentials" class="error">Invalid email or password</p>
   </div>
 </form>
+

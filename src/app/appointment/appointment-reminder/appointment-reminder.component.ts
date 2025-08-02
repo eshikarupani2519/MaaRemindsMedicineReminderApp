@@ -19,4 +19,9 @@ export class AppointmentReminderComponent {
     addAppointment(){
       this.router.navigate(['add-appointment'])
     }
+
+    goToDashboard() {
+    this.router.navigate(['dashboard']);
+  }
+
 }

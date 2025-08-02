@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-medicine-stock',
@@ -6,6 +7,10 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./medicine-stock.component.css']
 })
 export class MedicineStockComponent implements OnInit {
+
+  constructor(private router:Router){
+    
+  }
   startDate = new Date('2025-08-06');
   endDate = new Date('2025-09-06');
   totalMedicines = 20;
@@ -45,5 +50,9 @@ export class MedicineStockComponent implements OnInit {
     }
 
     this.calendar = columns;
+  }
+
+  goToDashboard() {
+    this.router.navigate(['/dashboard']);
   }
 }

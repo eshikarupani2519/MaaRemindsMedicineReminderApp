@@ -30,6 +30,7 @@ import { MedicineModule } from './medicine/medicine.module';
 import { AddAppointmentComponent } from './appointment/add-appointment/add-appointment.component';
 import { AppointmentReminderComponent } from './appointment/appointment-reminder/appointment-reminder.component';
 import { AppointmentHistoryComponent } from './appointment/appointment-history/appointment-history.component';
+import { AppointmentModule } from './appointment/appointment.module';
 
 @NgModule({
   declarations: [
@@ -47,6 +48,7 @@ import { AppointmentHistoryComponent } from './appointment/appointment-history/a
     FormsModule    ,
     MedicineModule ,
     PublicModule,
+    AppointmentModule,
     FormsModule      // ✅ If using ngModel anywhere
   ],
   providers: [],
