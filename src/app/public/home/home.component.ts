@@ -7,8 +7,10 @@ import { Router } from '@angular/router';
   styleUrls: ['./home.component.css']
 })
 export class HomeComponent {
+
 constructor(private router:Router){}
 navigateToPage(page:string){
   this.router.navigate([page]);
 }
+
 }
