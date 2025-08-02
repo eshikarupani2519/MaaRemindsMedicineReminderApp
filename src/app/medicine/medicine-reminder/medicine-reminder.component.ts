@@ -1,27 +1,47 @@
-import { Component } from '@angular/core';
+// src/app/medicine-reminder/medicine-reminder.ts
+import { Component, OnInit } from '@angular/core'; // <-- Import OnInit
 import { Router } from '@angular/router';
-
+import { PillsService } from '../pills.service'; // <-- Import the service
 
 @Component({
-  selector: 'app-medicine-reminder',
-  templateUrl: './medicine-reminder.component.html',
-  styleUrls: ['./medicine-reminder.component.css']
+  selector: 'app-medicine-reminder',
+  templateUrl: './medicine-reminder.component.html',
+  styleUrls: ['./medicine-reminder.component.css']
 })
-export class MedicineReminderComponent {
-  constructor(private router:Router){
-    
-  }
-  meds = [
-    {id:1, name: 'Aspirin - 500 mg', time: '9:00 AM', startDate:'08/03/2025',endDate:'09/03/2025',frequency:'daily',beforeOrAfterMeal:'before',quantityYouHave:30,description:'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Delectus, dicta quia quibusdam omnis aperiam natus doloribus ipsam hic autem enim?'},
-    {id:2, name: 'Metformin - 500 mg', time: '2:00 PM',  startDate:'08/03/2025',endDate:'09/03/2025',frequency:'daily',beforeOrAfterMeal:'before',quantityYouHave:30,description:'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Delectus, dicta quia quibusdam omnis aperiam natus doloribus ipsam hic autem enim?'},
-    {id:3, name: 'Ibuprofen - 200 mg', time: '8:00 PM' , startDate:'08/03/2025',endDate:'09/03/2025',frequency:'daily',beforeOrAfterMeal:'before',quantityYouHave:30,description:'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Delectus, dicta quia quibusdam omnis aperiam natus doloribus ipsam hic autem enim?'}
-  ];
+export class MedicineReminderComponent implements OnInit { // <-- Implement OnInit
+  
+  // meds is now initialized as an empty array
+  meds: any[] = []; 
 
-  addPill(){
-    this.router.navigate(['add-medicine'])
+  constructor(private router:Router, private pillsService: PillsService){
   }
-  goToMedicineInfo(medId:any){
-    this.router.navigate(['medicine-info',medId]);
+  
+  // ADD THIS LIFECYCLE HOOK
+  ngOnInit(): void {
+    this.fetchPills();
   }
+
+  fetchPills(): void {
+    this.pillsService.getPills().subscribe(
+      (pills) => {
+        // Assign the retrieved pills to the meds array
+        this.meds = pills;
+        console.log('Pills retrieved successfully:', this.meds);
+      },
+      (error) => {
+        console.error('Error fetching pills:', error);
+        // Handle error, e.g., show an error message to the user
+      }
+    );
+  }
+
+  addPill(){
+    this.router.navigate(['add-medicine'])
+  }
+
+  // The id is now the MongoDB _id
+  goToMedicineInfo(medId: any){
+    this.router.navigate(['medicine-info', medId]);
+  }
 
 }

@@ -1,14 +1,16 @@
-<div class="medicine-info">
-    <h2>{{medicine.name}}</h2>
-    <p>Tenure: {{medicine.startDate}} to {{medicine.endDate}}</p>
-    <p>Frequency: {{medicine.frequency}}</p>
-    <p>Timing: {{medicine.time}}</p>
-    <p>Before or after meal? -> {{medicine.beforeOrAfterMeal}}</p>
-    <p>Quantity of medicine remaining: {{medicine.quantityYouHave}}</p>
-    <p>description: {{medicine.description}}</p>
-    <div>
-        <button (click)="editMedicine(medicine.id)" class="btn btn-primary">Edit</button>
-     <button (click)="deleteMedicine(medicine.id)" class="btn btn-danger">Delete</button>
-    </div>
-    
+<div class="medicine-info" *ngIf="medicine">
+    <h2>{{medicine.pillName}}</h2>
+    <p>Tenure: {{medicine.startDate | date}} to {{medicine.endDate | date}}</p>
+    <p>Frequency: {{medicine.frequency}}</p>
+    <p>Timing: {{medicine.timing}}</p>
+    <p>Before or after meal? -> {{medicine.beforeAfterMeal}}</p>
+    <p>Quantity of medicine remaining: {{medicine.quantityYouHave}}</p>
+    <p>description: {{medicine.description}}</p>
+    <div>
+        <button (click)="editMedicine(medicine._id)" class="btn btn-primary">Edit</button>
+        <button (click)="deleteMedicine(medicine._id)" class="btn btn-danger">Delete</button>
+    </div>
+</div>
+<div *ngIf="!medicine">
+  <p>Loading medicine information...</p>
 </div>

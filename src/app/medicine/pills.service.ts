@@ -21,4 +21,30 @@ export class PillsService {
 
     return this.http.post(`${this.apiUrl}/add-pill`, pillData, { headers });
   }
+
+  // 
+  getPills(): Observable<any> {
+    const token = localStorage.getItem('token');
+    const headers = new HttpHeaders({
+      'Content-Type': 'application/json',
+      'Authorization': `Bearer ${token}`
+    });
+    return this.http.get(`${this.apiUrl}/pills`, { headers });
+  }
+  deletePill(pillId: string): Observable<any> {
+    const token = localStorage.getItem('token');
+    const headers = new HttpHeaders({
+      'Content-Type': 'application/json',
+      'Authorization': `Bearer ${token}`
+    });
+    return this.http.delete(`${this.apiUrl}/pills/${pillId}`, { headers });
+  }
+  getPillById(pillId: string): Observable<any> {
+    const token = localStorage.getItem('token');
+    const headers = new HttpHeaders({
+      'Content-Type': 'application/json',
+      'Authorization': `Bearer ${token}`
+    });
+    return this.http.get(`${this.apiUrl}/pills/${pillId}`, { headers });
+  }
 }
