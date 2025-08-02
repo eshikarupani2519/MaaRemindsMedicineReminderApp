@@ -13,15 +13,10 @@ const routes: Routes = [
   {path:'',component:HomeComponent},
   {path:'login',component:LoginComponent},
   {path:'register',component:RegisterComponent},
-<<<<<<< HEAD
-  {path:'profile',component:ProfileComponent}
-,{path:'forgotPW',component:ForgotPWComponent},
-{path:'dashboard',component:DashboardComponent}
-
-=======
   {path:'profile',component:ProfileComponent},
-  {path:'forgotPW',component:ForgotPWComponent}
->>>>>>> c8f3317c2a8963c23a078a1d0c79006beaee6a25
+  {path:'forgotPW',component:ForgotPWComponent},
+  {path:'dashboard',component:DashboardComponent},
+  
 ];
 
 @NgModule({
