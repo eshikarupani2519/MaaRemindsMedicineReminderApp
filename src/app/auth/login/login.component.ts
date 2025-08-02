@@ -146,7 +146,7 @@ export class LoginComponent {
         }
 
         // ✅ Navigate to Home/Dashboard
-        this.router.navigate(['home']);
+        this.router.navigate(['dashboard']);
       },
       error: (err: any) => {
         console.error('❌ Login error:', err);
@@ -154,6 +154,7 @@ export class LoginComponent {
         this.inValidCredentials = true;
       },
     });
+   
   }
 
   navigateToForgotPW() {
