@@ -1,0 +1,30 @@
+<div class="dashboard-container">
+  <div class="header">
+    <h1>Appointment Reminders</h1>
+
+    <div class="sort-container">
+      <label for="sort">Sort by:</label>
+      <select id="sort">
+        <option value="daily">Daily</option>
+        <option value="weekly">Weekly</option>
+        <option value="monthly">Monthly</option>
+        <option value="quarterly">Quarterly</option>
+      </select>
+    </div>
+
+    <button class="new-appointment-btn" (click)="addAppointment()">+ New Appointment</button>
+    <button class="rtn-to-dashboard">return to dashboard</button>
+  </div>
+
+  <div class="cards-container">
+    <div class="card" *ngFor="let appointment of appointments">
+      <div class="card-content">
+        <div>
+          <h3>{{ appointment.clinicName }}</h3>
+          <p>on {{ appointment.date }} at {{appointment.time}}</p>
+        </div>
+        <div class="arrow">➔</div>
+      </div>
+    </div>
+  </div>
+</div>
