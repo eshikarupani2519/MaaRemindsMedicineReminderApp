@@ -1,14 +1,15 @@
 <div class="dashboard-container">
   <div class="header">
     <h1>Dashboard</h1>
-    <button>Profile</button>
+    <button (click)="navigateToPage('profile')">Profile</button>
   </div>
 
   <div class="cards-container">
-    <div class="card">Medication Reminders</div>
-    <div class="card">Your Appointments</div>
-    <div class="card">Missed Dosages</div>
-    <div class="card">History</div>
-    <div class="card">My Medicine Stocks</div>
+    <div class="card" (click)="navigateToPage('medication-reminders')">Medication Reminders</div>
+    <div class="card" (click)="navigateToPage('your-appointments')">Your Appointments</div>
+    <div class="card" (click)="navigateToPage('missed-dosages')">Missed Dosages</div>
+    <div class="card" (click)="navigateToPage('medicine-history')">Medicine History</div>
+    <div class="card" (click)="navigateToPage('my-medicines-stock')">My Medicine Stocks</div>
+     <div class="card" (click)="navigateToPage('appointment-history')">Appointment History</div>
   </div>
 </div>

@@ -22,11 +22,20 @@ const routes: Routes = [
   {path:'forgotPW',component:ForgotPWComponent},
   {path:'dashboard',component:DashboardComponent},
   {path:'medicine-reminder',component:MedicineReminderComponent},
+<<<<<<< HEAD
+  {path:'add-medicine',component:AddMedicineComponent}
+
+
+
+  ,{path:'medication-reminders',component:MedicineReminderComponent},
+  
+=======
   {path:'add-medicine',component:AddMedicineComponent},
   {path:'add-appointment',component:AddAppointmentComponent},
   {path:'appointment-reminder',component:AppointmentReminderComponent}
   
 
+>>>>>>> 3c5b8a41e45e7fbb86c63251e51ae1ca4bb8545e
 ];
 
 @NgModule({
