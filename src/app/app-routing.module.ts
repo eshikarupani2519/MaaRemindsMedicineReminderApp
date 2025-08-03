@@ -48,7 +48,7 @@ const routes: Routes = [
   {path:'medicine-history',component:MedicineHistoryComponent},
   {path:'medicine-stock',component:MedicineStockComponent},
   {path:'missed-dosage',component:MissedDosageComponent}
-
+,{path:'add-medicine/:id',component:AddMedicineComponent}
 ];
 
 @NgModule({

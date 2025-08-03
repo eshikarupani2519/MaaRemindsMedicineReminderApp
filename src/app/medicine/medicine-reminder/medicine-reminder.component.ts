@@ -15,20 +15,18 @@ export class MedicineReminderComponent implements OnInit { // <-- Implement OnIn
 
   constructor(private router:Router, private pillsService: PillsService){
   }
-<<<<<<< HEAD
+
   
   // ADD THIS LIFECYCLE HOOK
   ngOnInit(): void {
     this.fetchPills();
-=======
-<<<<<<< HEAD
+  }
   goToDashboard() {
     this.router.navigate(['/dashboard']);
-=======
+  }
   goToMedicineInfo(medId:any){
     this.router.navigate(['medicine-info',medId]);
->>>>>>> e4b6b87e8b8ea9e26c628b545e7eaa8d210e0e4b
->>>>>>> d62894be748320727a053e9885dcb7cab016e7d2
+
   }
 
   fetchPills(): void {
@@ -50,8 +48,6 @@ export class MedicineReminderComponent implements OnInit { // <-- Implement OnIn
   }
 
   // The id is now the MongoDB _id
-  goToMedicineInfo(medId: any){
-    this.router.navigate(['medicine-info', medId]);
-  }
+ 
 
 }

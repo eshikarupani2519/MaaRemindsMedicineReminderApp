@@ -1,73 +1,5 @@
-<<<<<<< HEAD
 <div>
-    
-<form class="reg-form" [formGroup]="addPill" (ngSubmit)="submitData()">
-    <h2 class="text-primary text-center my-2">Add a Pill</h2>
-=======
-<!-- <div>
-    <h2 class="text-primary text-center my-2">Add a Pill</h2>
-<form class="reg-form" [formGroup]="addPill" (ngSubmit)="onSubmit()">
->>>>>>> e4b6b87e8b8ea9e26c628b545e7eaa8d210e0e4b
-<div class="label-input">
-    <label for="email">Pill name</label>
-    <input type="text" name="name" required formControlName="name">
-</div>
-<p *ngIf="isFormControlError('name')" class="errors">name required</p>
-
-<div class="label-input">
-    <label for="startDate">Start date</label>
-    <input type="date" name="startDate" required formControlName="startDate">
-</div>
-<p *ngIf="isFormControlError('phone')" class="errors">Start date required</p>
-
-<div class="label-input">
-    <label for="endDate">End date</label>
-    <input type="date" name="endDate" required formControlName="endDate">
-</div>
-<p *ngIf="isFormControlError('phone')" class="errors">End date required</p>
-
-<div class="label-input">
-    <label for="frequency">Frequency</label>
-    <select name="frequency" formControlName="frequency">
-        <option value="Daily">Daily</option>
-        <option value="Alternatively">Alternatively</option>
-    </select>
-</div>
-<p *ngIf="isFormControlError('frequency')" class="errors">frequency required</p>
-
-<div class="label-input">
-    <label for="timing">Timing</label>
-    <input type="time" name="timing" required formControlName="timing">
-</div>
-<p *ngIf="isFormControlError('timing')" class="errors">timing required</p>
-
-<div class="label-input">
-    <label for="beforeOrAfterMeal">Before/After meal</label>
-    <select name="beforeOrAfterMeal" formControlName="beforeOrAfterMeal">
-        <option value="Before">Before</option>
-        <option value="After">After</option>
-    </select>
-</div>
-<p *ngIf="isFormControlError('beforeOrAfterMeal')" class="errors">before Or After Meal Information required</p>
-
-<div class="label-input">
-    <label for="quantityYouHave">quantityYouHave</label>
-    <input type="text" name="quantityYouHave" required formControlName="quantityYouHave">
-</div>
-<p *ngIf="isFormControlError('quantityYouHave')" class="errors">quantityYouHave required</p>
-
-<div class="label-input">
-    <label for="description">description</label>
-    <input type="description" name="description" required formControlName="description">
-</div>
-
-<button [disabled]="this.addPill.invalid" >Add</button>
-</form>
-</div>
-{{regFormGroup.value | json}} -->
-
-<div>
-    <h2 class="text-primary text-center my-2">Add a Pill</h2>
+    <h2 class="text-primary text-center my-2">{{ formTitle }}</h2>
     <form class="reg-form" [formGroup]="addPill" (ngSubmit)="onSubmit()">
         <div class="label-input">
             <label for="pillName">Pill name</label>
@@ -122,6 +54,6 @@
             <input type="description" name="description" required formControlName="description">
         </div>
 
-        <button type="submit" [disabled]="addPill.invalid">Add</button>
+        <button type="submit" [disabled]="addPill.invalid">{{ buttonText }}</button>
     </form>
 </div>

@@ -39,6 +39,8 @@ export class MedicineInfoComponent implements OnInit {
 
   editMedicine(id: any) {
     console.log('Edit clicked for ID:', id);
+    // ADDED: The routing logic to navigate to the add-medicine component with the pill's ID
+    this.router.navigate(['add-medicine',id]); 
   }
 
   deleteMedicine(id: any) {
