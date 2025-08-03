@@ -19,4 +19,8 @@ export class MissedDosageComponent {
       addPill(){
         this.router.navigate(['add-medicine'])
       }
+
+      goToDashboard() {
+    this.router.navigate(['/dashboard']);
+  }
 }

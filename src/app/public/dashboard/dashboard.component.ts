@@ -9,7 +9,7 @@ import { Router} from '@angular/router';
 })
 export class DashboardComponent {
   constructor(private router:Router){}
-navigateToPage(page:string){
-this.router.navigate([page])
-}
+navigateToPage(path: string) {
+    this.router.navigate([`/${path}`]);
+  }
 }

@@ -15,4 +15,9 @@ export class AppointmentHistoryComponent {
         { name: 'Dr Eshika', time: '2:00 PM' ,date:'19/10/25'},
         { name: 'Dr Anshu', time: '8:00 PM',date:'19/10/25'}
       ];
+
+    goToDashboard() {
+    this.router.navigate(['/dashboard']);
+  }
+
 }
